@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Outputs
+runs/
+outputs/
+temp/
+uploads/
